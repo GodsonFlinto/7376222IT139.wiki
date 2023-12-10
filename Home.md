@@ -5,5 +5,8 @@ CHECKING NPM - (NODE PACKAGING MANAGER) by using the code npm -v
 ![image](https://github.com/GodsonFlinto/7376222IT139/assets/153415803/05f75e44-d9b6-4848-bd6f-cd0aec5fec3a)
 
 Writing and Printing "Hello World - 7376222IT139 - GODSON FLINTO J" in Node.js
+
+![image](https://github.com/GodsonFlinto/7376222IT139/assets/153415803/90b268d8-d092-41ba-a55e-a7c3fd214c06)
+
 ![image](https://github.com/GodsonFlinto/7376222IT139/assets/153415803/f3407715-9d9f-41a5-b318-f6345cba6a62)
 
