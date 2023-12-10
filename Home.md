@@ -15,4 +15,10 @@ Executing "Hello, 7376222IT139 GODSON FLINTO J" in Angular
 
 ![image](https://github.com/GodsonFlinto/7376222IT139/assets/153415803/0808178d-9077-4487-8562-555186c7ce5d)
 
+![image](https://github.com/GodsonFlinto/7376222IT139/assets/153415803/afad24ba-c2d0-4d20-af21-212d155e7b2d)
+![image](https://github.com/GodsonFlinto/7376222IT139/assets/153415803/6b95db9e-0b89-4b30-b6b5-97e7d5a0c143)
+
+![image](https://github.com/GodsonFlinto/7376222IT139/assets/153415803/aca8805f-1193-4b8e-9bc1-8e668274179c)
+
+
 
