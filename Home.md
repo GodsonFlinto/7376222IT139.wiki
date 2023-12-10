@@ -9,3 +9,10 @@ Executing "Hello World - 7376222IT139 - GODSON FLINTO J" in Node.js
 
 ![image](https://github.com/GodsonFlinto/7376222IT139/assets/153415803/f3407715-9d9f-41a5-b318-f6345cba6a62)
 
+Executing "Hello, 7376222IT139 GODSON FLINTO J" in Angular
+
+![image](https://github.com/GodsonFlinto/7376222IT139/assets/153415803/908636ae-f5e0-4ce6-8394-0366e9530d93)
+
+![image](https://github.com/GodsonFlinto/7376222IT139/assets/153415803/0808178d-9077-4487-8562-555186c7ce5d)
+
+
