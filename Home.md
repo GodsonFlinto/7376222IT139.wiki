@@ -27,6 +27,14 @@ INSTALLING GIT AND CHECKING THE VERSION OF GIT
 INSTALLING MongoDB and moving into Mongo DB COMPASS
 ![image](https://github.com/GodsonFlinto/7376222IT139/assets/153415803/4af01c58-82f8-4ba5-8e54-25285beb2269)
 
+COMMAND TO CREATE COLLECTION IN MONGODB
+
+![image](https://github.com/GodsonFlinto/7376222IT139/assets/153415803/56ec9088-becd-4580-816c-a43fba4f7289)
+
+INSERTING DATA IN MongoDB
+![image](https://github.com/GodsonFlinto/7376222IT139/assets/153415803/2694620a-a67a-4f20-8e46-f6577e3e5ef3)
+
+
 
 
 
