@@ -50,4 +50,6 @@ PRINTING "Welcome to bezkoder application - 7376222IT139 - GODSON FLINTO J" by u
 ![image](https://github.com/GodsonFlinto/7376222IT139/assets/153415803/4c283515-7fae-4446-af17-d25c3209b4b6)
 
 
-
+CONNECTING THE BACKEND EXPRESS WITH MongoDB AND GETTING THE OUTPUT AS {"message":"7376222IT139 - GODSON FLINTO J"}
+![image](https://github.com/GodsonFlinto/7376222IT139/assets/153415803/40adcf72-af55-4293-b60b-40a93c7d1a42)
+![image](https://github.com/GodsonFlinto/7376222IT139/assets/153415803/0af322bf-daa2-4e72-9672-7873fb465abd)
