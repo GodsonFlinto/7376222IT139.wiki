@@ -32,7 +32,12 @@ COMMAND TO CREATE COLLECTION IN MONGODB
 ![image](https://github.com/GodsonFlinto/7376222IT139/assets/153415803/56ec9088-becd-4580-816c-a43fba4f7289)
 
 INSERTING DATA IN MongoDB
-![image](https://github.com/GodsonFlinto/7376222IT139/assets/153415803/2694620a-a67a-4f20-8e46-f6577e3e5ef3)
+
+![image](https://github.com/GodsonFlinto/7376222IT139/assets/153415803/7c21fd39-d752-47fc-bbf8-68beb2f8d0a3)
+
+
+
+
 
 
 
