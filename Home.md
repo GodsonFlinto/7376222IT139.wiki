@@ -39,10 +39,15 @@ INSERTING DATA IN MongoDB
 FINDING the data in MongoDB
 ![image](https://github.com/GodsonFlinto/7376222IT139/assets/153415803/ced0040f-0301-4c79-be3e-f151313c36e1)
 
+ADDING package.json in NODEJS-EXPRESS-MONGODB folder
+![image](https://github.com/GodsonFlinto/7376222IT139/assets/153415803/23880291-21d2-4ee0-a01b-d7a5a7986a69)
 
 
+EXECUTING npm install express mongoose --save COMMAN
+![image](https://github.com/GodsonFlinto/7376222IT139/assets/153415803/141b06cd-9010-41e3-8b10-78df1f433b4e)
 
-
+PRINTING "Welcome to bezkoder application - 7376222IT139 - GODSON FLINTO J" by using EXPRESS backend
+![image](https://github.com/GodsonFlinto/7376222IT139/assets/153415803/4c283515-7fae-4446-af17-d25c3209b4b6)
 
 
 
