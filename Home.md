@@ -24,4 +24,9 @@ INSTALLING GIT AND CHECKING THE VERSION OF GIT
 ![image](https://github.com/GodsonFlinto/7376222IT139/assets/153415803/aca8805f-1193-4b8e-9bc1-8e668274179c)
 
 
+INSTALLING MongoDB and moving into Mongo DB COMPASS
+![image](https://github.com/GodsonFlinto/7376222IT139/assets/153415803/4af01c58-82f8-4ba5-8e54-25285beb2269)
+
+
+
 
