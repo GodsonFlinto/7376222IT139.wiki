@@ -36,6 +36,9 @@ INSERTING DATA IN MongoDB
 ![image](https://github.com/GodsonFlinto/7376222IT139/assets/153415803/7c21fd39-d752-47fc-bbf8-68beb2f8d0a3)
 
 
+FINDING the data in MongoDB
+![image](https://github.com/GodsonFlinto/7376222IT139/assets/153415803/ced0040f-0301-4c79-be3e-f151313c36e1)
+
 
 
 
