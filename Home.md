@@ -62,3 +62,5 @@ POSTING THE NEW INFORMATION TO MONGODB BY USING POST METHOD
 
 GITHUB COMMANDS TO PUSH CODE IN GITHUB
 ![image](https://github.com/GodsonFlinto/7376222IT139/assets/153415803/6a8b7a49-7351-4b39-8e44-7fe9144011dc)
+![image](https://github.com/GodsonFlinto/7376222IT139/assets/153415803/31afdd11-8bc3-433f-b63e-c9f54359fe64)
+![image](https://github.com/GodsonFlinto/7376222IT139/assets/153415803/adacd37c-5c97-4472-bae5-ddb0e8f40806)
